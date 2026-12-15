@@ -52,7 +52,8 @@ img { display: block; }
 }
 .brand { display: block; }
 .brand img { height: 54px; width: auto; }
-nav { display: flex; gap: 36px; }
+nav { display: flex; gap: 32px; }
+.nav-short { display: none; }
 .nav { font-size: 14px; letter-spacing: .03em; }
 .nav:hover { color: var(--blue); }
 
@@ -132,6 +133,7 @@ h1 {
   margin: 0;
 }
 .section-heading > p {
+  max-width: 460px;
   font-size: 16px;
   color: var(--muted);
   line-height: 1.6;
@@ -187,12 +189,95 @@ h1 {
   white-space: nowrap;
 }
 
+/* ---------- Qué hacemos (pantallazo) ---------- */
+
+.services { padding: 90px 7% 96px; background: #fff; }
+.services-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 48px;
+}
+.services-list li {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  column-gap: 18px;
+  align-content: start;
+  padding: 26px 0 28px;
+  border-top: 1px solid var(--line);
+}
+.icono {
+  grid-row: span 2;
+  width: 44px;
+  height: 44px;
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 1.6;
+}
+.services-list h3 {
+  margin: 3px 0 6px;
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: -.02em;
+}
+.services-list p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.more {
+  display: inline-block;
+  margin-top: 30px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--navy);
+  font-size: 16px;
+}
+.more:hover { color: var(--blue); border-color: var(--blue); }
+
+/* ---------- Nosotros ---------- */
+
+.about { padding: 90px 7% 100px; background: #fff; }
+.about .section-heading { margin-bottom: 64px; }
+.about-title {
+  margin: 0 0 26px;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: -.03em;
+}
+.steps {
+  list-style: none;
+  margin: 0 0 76px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 36px;
+}
+.steps li { padding-top: 20px; border-top: 2px solid var(--navy); }
+.steps span { display: block; margin-bottom: 14px; font-size: 14px; letter-spacing: .08em; color: var(--blue); }
+.steps h4 { margin: 0 0 8px; font-size: 20px; font-weight: 400; letter-spacing: -.02em; }
+.steps p { margin: 0; max-width: 28ch; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.detail {
+  margin: 0 0 76px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 56px;
+}
+.detail div {
+  display: grid;
+  grid-template-columns: minmax(150px, 230px) 1fr;
+  gap: 20px;
+  padding: 18px 0 19px;
+  border-top: 1px solid var(--line);
+}
+.detail dt { font-size: 16px; line-height: 1.45; }
+.detail dd { margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted); }
+.about-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.about-cols p { margin: 0; max-width: 52ch; font-size: 16px; line-height: 1.6; color: var(--muted); }
+
 /* ---------- Contacto y pie ---------- */
 
 .contact {
   margin: 0 7%;
-  padding: 56px 0 64px;
-  border-top: 1px solid var(--line);
+  padding: 64px 0 72px;
   display: flex;
   justify-content: space-between;
   align-items: end;
@@ -307,6 +392,14 @@ dialog:focus { outline: none; }
 }
 .toast.show { opacity: 1; }
 
+/* ---------- Tablet ---------- */
+
+@media (max-width: 1000px) {
+  .services-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .detail { grid-template-columns: 1fr; }
+}
+
 /* ---------- Celular ---------- */
 
 @media (max-width: 650px) {
@@ -314,13 +407,23 @@ dialog:focus { outline: none; }
   .top { padding: 8px 6%; }
   .brand img { height: 40px; }
   nav { gap: 20px; }
-  .nav-contact { display: none; }
+  .nav-contact, .nav-services, .nav-long { display: none; }
+  .nav-short { display: inline; }
   .hero { height: calc(88svh - var(--header)); min-height: 490px; }
   .hero-copy { left: 7%; top: 30%; right: 7%; }
   .hero-bottom { bottom: 24px; font-size: 12px; }
   .hero-bottom div { gap: 12px; }
   h1 { font-size: 44px; }
   .works { padding-top: 55px; }
+  .services, .about { padding-top: 55px; padding-bottom: 64px; }
+  .services-list { grid-template-columns: 1fr; }
+  .services-list li { padding: 20px 0 22px; }
+  .about .section-heading { margin-bottom: 44px; }
+  .about-title { font-size: 23px; margin-bottom: 20px; }
+  .steps { grid-template-columns: 1fr; row-gap: 26px; margin-bottom: 56px; }
+  .detail { margin-bottom: 56px; }
+  .detail div { grid-template-columns: 1fr; gap: 4px; }
+  .about-cols { grid-template-columns: 1fr; gap: 40px; }
   .section-heading { display: block; margin-bottom: 30px; }
   .section-heading > p { margin-top: 20px; }
   .grid { grid-template-columns: 1fr; gap: 32px; }
