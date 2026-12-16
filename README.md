@@ -1,6 +1,6 @@
 # Orion Aluminio · Sitio de obras
 
-Página para mostrar las obras de Orion Aluminio S.A. No necesita servidor ni base de datos:
+Página para mostrar las obras de Orion Aluminio. No necesita servidor ni base de datos:
 son archivos que GitHub Pages publica tal cual.
 
 ```

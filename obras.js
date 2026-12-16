@@ -10,7 +10,7 @@
 */
 
 const SITIO = {
-  empresa: "Orion Aluminio S.A.",
+  empresa: "Orion Aluminio",
   lema: "Tecnología y diseño en aberturas.",
   localidad: "Quilmes, Buenos Aires",
 
