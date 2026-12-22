@@ -58,6 +58,22 @@ def orden_natural(ruta: Path):
     return [int(p) if p.isdigit() else p.lower() for p in re.split(r"(\d+)", ruta.stem)]
 
 
+def sacar_marco_blanco(im):
+    """Recorta el marco blanco liso que traen algunas fotos (las de revista, por ejemplo).
+    Solo recorta si el blanco está en dos lados opuestos, así no le come el cielo a una foto."""
+    caja = im.convert("L").point(lambda v: 255 if v < 245 else 0).getbbox()
+    if not caja:
+        return im
+    ancho, alto = im.size
+    x0, y0, x1, y1 = caja
+    margen_x, margen_y = ancho * 0.01, alto * 0.01
+    arriba_y_abajo = y0 > margen_y and alto - y1 > margen_y
+    costados = x0 > margen_x and ancho - x1 > margen_x
+    if not (arriba_y_abajo or costados) or (x1 - x0) * (y1 - y0) < ancho * alto * 0.3:
+        return im
+    return im.crop(caja)
+
+
 def fotos_de(carpeta: Path):
     fotos = sorted(
         (f for f in carpeta.iterdir() if f.is_file() and f.suffix.lower() in EXTENSIONES),
@@ -93,7 +109,7 @@ def agregar(carpeta: Path, nombre: str, lugar: str, reemplazar: bool):
         try:
             with Image.open(foto) as im:
                 im = ImageOps.exif_transpose(im)  # endereza las fotos del celular
-                im = im.convert("RGB")
+                im = sacar_marco_blanco(im.convert("RGB"))
                 im.thumbnail((LADO_MAXIMO, LADO_MAXIMO), Image.LANCZOS)
                 guardadas += 1
                 im.save(destino / f"{guardadas:02d}.webp", "WEBP", quality=CALIDAD, method=6)

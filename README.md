@@ -5,11 +5,11 @@ son archivos que GitHub Pages publica tal cual.
 
 ```
 index.html              ← la página
-obras.js                ← lo único que hace falta editar (contacto y lista de obras)
+obras.js                ← lo único que hace falta editar (obras y fotos de la portada)
 css/estilos.css         ← diseño
 js/sitio.js             ← funcionamiento (grilla, visor de fotos, portada)
 fotos/<obra>/01.webp…   ← una carpeta por obra; la 01 es la foto de la tarjeta
-logo/                   ← logo en SVG y PNG, azul y blanco, símbolo e ícono
+logo/                   ← logo OA (oa.png), nombre en SVG (nombre.svg y nombre-blanco.svg) e ícono
 favicon-32.png, apple-touch-icon.png   ← íconos de la pestaña y del celular
 compartir.jpg           ← imagen que aparece al mandar el link por WhatsApp
 herramientas/           ← script para sumar obras
@@ -49,11 +49,17 @@ Si no aparece: *Settings → Pages → Deploy from a branch → main → / (root
 
 ---
 
-## Cambiar el contacto
+## Cambiar las fotos de la portada
 
-En `obras.js`, completá `whatsapp`, `email` o `instagram`. Lo que quede vacío (`""`) no se muestra.
-El WhatsApp va solo con números y con el código de país, por ejemplo `"5491123456789"`.
-Mientras estén todos vacíos, la sección de contacto no aparece.
+Arriba de todo pasan de fondo fotos de cinco obras. En `obras.js`, la obra con `destacada: 1`
+sale primera, la `2` segunda, y así. Con `fotoPortada` elegís qué foto de esa obra se usa
+(por ejemplo `fotoPortada: 10` usa la `10.webp`). Para sacar una obra de la portada, borrá su
+`destacada`.
+
+## Orden de la grilla
+
+Las obras salen en la grilla en el mismo orden que en `obras.js`. La primera sale en grande.
+Si la foto 01 de una obra es vertical, agregale `vertical: true` y ocupa dos filas.
 
 ## Sumar una obra
 
@@ -64,8 +70,8 @@ pip install pillow
 python herramientas/agregar_obra.py "C:/Users/Damian/Downloads/Casa Nueva" --lugar "Quilmes"
 ```
 
-Achica las fotos, las endereza si vienen del celular, las guarda en `fotos/casa-nueva/`
-y suma la obra al final de `obras.js`. Si en la carpeta hay una foto llamada `portada.jpg`,
+Achica las fotos, las endereza si vienen del celular, les saca el marco blanco si lo tienen,
+las guarda en `fotos/casa-nueva/` y suma la obra al final de `obras.js`. Si en la carpeta hay una foto llamada `portada.jpg`,
 esa queda como portada. Podés pasarle varias carpetas juntas.
 
 **A mano.** Creá `fotos/casa-nueva/` con las fotos numeradas `01.webp`, `02.webp`… y agregá una línea
@@ -79,6 +85,14 @@ Si las fotos son .jpg, agregá `formato: "jpg"` a la línea.
 
 Para que una obra pase en la portada, poné `destacada: 1` (2, 3… es el orden),
 y con `fotoPortada: 7` elegís qué foto se muestra ahí.
+
+**Una obra que es un video.** Subí el video a YouTube y agregá una línea con el código del video
+(lo que va después de `watch?v=` en el link) y `fotos: 0`. En la grilla sale con la imagen del
+video y un botón de play, y al tocarla se reproduce en el visor:
+
+```js
+{ nombre: "Edificio Rivera Plaza", lugar: "", carpeta: "edificio-rivera-plaza", fotos: 0, youtube: "cbmvZO3QFjg" },
+```
 
 Cada obra tiene su propio link (por ejemplo `.../#obra/la-alicia`). El botón *Compartir* del visor
 lo manda directo por WhatsApp desde el celular.

@@ -4,184 +4,183 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Orion Aluminio · Aberturas de aluminio a medida en CABA y GBA</title>
-  <meta name="description" content="Fabricamos y colocamos aberturas de aluminio a medida en CABA y GBA: ventanas, puertas, mamparas, DVH, mosquiteros y más. Más de 20 años de experiencia y taller propio en Quilmes.">
+  <meta name="description" content="Más de 20 años fabricando aberturas de aluminio a medida en CABA y GBA: ventanas, puertas, mamparas, DVH, mosquiteros y más. Conocé nuestras obras.">
 
   <!-- Vista previa al compartir el link (WhatsApp, Facebook, etc.).
        Cuando tengas el dominio propio, cambiá la dirección de og:url y og:image. -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Orion Aluminio · Aberturas de aluminio a medida">
-  <meta property="og:description" content="Más de 20 años fabricando y colocando aberturas en CABA y GBA. Conocé nuestras obras.">
+  <meta property="og:description" content="Más de 20 años fabricando aberturas de aluminio a medida. Conocé nuestras obras.">
   <meta property="og:url" content="https://damianrondinon.github.io/orion-aluminio/">
   <meta property="og:image" content="https://damianrondinon.github.io/orion-aluminio/compartir.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#082d50">
+  <meta name="theme-color" content="#ffffff">
 
-  <link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
   <header class="top">
-    <a class="brand" href="#inicio" aria-label="Orion Aluminio, ir al inicio">
-      <img src="logo/logo.svg" alt="Orion Aluminio" width="423" height="104">
-    </a>
-    <nav>
-      <a class="nav nav-services" href="#servicios">Qué hacemos</a>
-      <a class="nav" href="#obras"><span class="nav-long">Nuestras obras</span><span class="nav-short">Obras</span></a>
-      <a class="nav" href="#nosotros">Nosotros</a>
-      <a class="nav nav-contact" href="#contacto">Contacto</a>
-    </nav>
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Orion Aluminio, ir al inicio">
+        <img class="marca" src="logo/oa.png" alt="" width="216" height="132">
+        <img class="nombre" src="logo/nombre.svg" alt="" width="259" height="83">
+      </a>
+      <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Secciones">
+        <a href="#servicios">Qué hacemos</a>
+        <a href="#obras">Obras</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section class="hero" id="inicio" aria-label="Portada">
       <div class="slideshow" aria-hidden="true"></div>
       <div class="shade"></div>
-      <div class="hero-copy">
-        <p class="eyebrow">MÁS DE 20 AÑOS EN ABERTURAS</p>
-        <h1>Tecnología y diseño<br>en aberturas.</h1>
-        <a class="explore" href="#obras">Explorá nuestras obras</a>
+      <div class="hero-copy wrap">
+        <p class="kicker">Más de 20 años fabricando a medida</p>
+        <h1 class="titulo">Tecnología y diseño en aberturas.</h1>
+        <p class="hero-text">Aberturas de aluminio a medida para casas, departamentos, locales y edificios, en CABA y GBA.</p>
+        <a class="boton" href="#obras">Ver nuestras obras</a>
+        <a class="hero-name" id="hero-name" href="#obras"></a>
       </div>
-      <div class="hero-bottom">
-        <a id="hero-name" href="#obras"></a>
-        <div>
-          <span id="slide-count"></span>
-          <button id="pause" type="button">Pausar</button>
+      <svg class="cinta" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="cintaA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d0927"/><stop offset=".55" stop-color="#e5194a"/><stop offset="1" stop-color="#ff4a70"/></linearGradient>
+          <linearGradient id="cintaB" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4a0414"/><stop offset=".5" stop-color="#8f0b2c"/><stop offset="1" stop-color="#c8143f"/></linearGradient>
+        </defs>
+        <polygon points="-20,140 1060,92 1086,128 -20,176" fill="url(#cintaA)"/>
+        <polygon points="1060,92 1086,128 1470,20 1446,-2" fill="url(#cintaB)"/>
+        <line x1="1060" y1="92" x2="1086" y2="128" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+      </svg>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="wrap">
+        <div class="encabezado">
+          <h2 class="titulo">Qué hacemos</h2>
+          <p>Fabricamos y colocamos aberturas de aluminio a medida, con más de 20 años de oficio, para casas, departamentos, locales y edificios.</p>
         </div>
+        <ul class="servicios">
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="3" width="22" height="24" rx="1"/><path d="M15 3v24M4 15h22"/></svg>
+            <div><h3>Ventanas</h3><p>Corredizas, de abrir, oscilobatientes, banderolas y más.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="7" y="2" width="16" height="26" rx="1"/><circle cx="19" cy="16" r="1.3"/></svg>
+            <div><h3>Puertas</h3><p>De abrir, corredizas, puertas balcón y vaivén.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="7" y="2" width="16" height="25" rx="1"/><path d="M12.3 2v25M17.7 2v25M7 8.5h16M7 15h16M7 21.5h16M3 27h24"/></svg>
+            <div><h3>Piel de vidrio</h3><p>Fachadas integrales de vidrio para edificios, oficinas y locales.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="5" y="3" width="20" height="24" rx="1"/><path d="M10 9l6-4M10 15l9-6M14 19l6-4"/></svg>
+            <div><h3>Mamparas de baño</h3><p>A medida de cada baño.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="4" width="22" height="22" rx="1"/><path d="M4 11h22M4 18h22M11 4v22M18 4v22" stroke-width="1"/></svg>
+            <div><h3>Mosquiteros</h3><p>A medida de cada abertura.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M9 3l4 3v21l-4-3zM17 3l4 3v21l-4-3z"/></svg>
+            <div><h3>DVH</h3><p>Doble vidrio hermético: aísla del frío, del calor y del ruido.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="4" width="22" height="9" rx="1"/><path d="M6 17h18M6 21h18M6 25h18"/></svg>
+            <div><h3>Insonorización de tapa rollos</h3><p>Para que no pasen ruido, frío ni aire.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 13L15 4l12 9M7 10v16M23 10v16M3 26h24M11 20v6M15 20v6M19 20v6M7 20h16"/></svg>
+            <div><h3>Techos vidriados y barandas</h3><p>A medida de cada obra.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="3" width="24" height="24" rx="1"/><rect x="8" y="8" width="14" height="14"/></svg>
+            <div><h3>Premarcos y tapajuntas</h3><p>Para obra nueva.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M19 4a6 6 0 0 0-5.6 8.2L4 21.6 8.4 26l9.4-9.4A6 6 0 0 0 26 11l-3.6 3.6-4-1-1-4L21 6a6 6 0 0 0-2-2z"/></svg>
+            <div><h3>Service y reparación</h3><p>Ruedas, cierres, burletes y felpas.</p></div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Pantallazo de lo que hacemos -->
-    <section class="services" id="servicios">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">QUÉ HACEMOS</p>
-          <h2>Aberturas de aluminio a medida.</h2>
+    <section class="seccion seccion-gris" id="obras">
+      <div class="wrap">
+        <div class="encabezado">
+          <h2 class="titulo">Nuestras obras</h2>
+          <p>Proyectos que hablan por sí mismos. Tocá una obra para ver todas sus fotos.</p>
         </div>
-        <p>Más de 20 años fabricando y colocando aberturas para casas, departamentos, locales y edificios, en CABA y GBA.</p>
+        <div id="grid" class="grid"></div>
       </div>
-      <ul class="services-list">
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="8" width="28" height="24"/><path d="M20 8v24M16.5 18v4M23.5 18v4"/></svg>
-          <h3>Ventanas</h3>
-          <p>Corredizas, de abrir, oscilobatientes, banderolas y más.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="5" width="18" height="29"/><path d="M25 18.5v4M6 34h28"/></svg>
-          <h3>Puertas</h3>
-          <p>De abrir, corredizas, puertas balcón y vaivén.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 6h8v5M9.5 11h9M11 14.5v2M14 14.5v2M17 14.5v2"/><rect x="23" y="6" width="11" height="28"/><path d="M26 13l5-3M6 34h28"/></svg>
-          <h3>Mamparas de baño</h3>
-          <p>A medida de cada baño.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26"/><path d="M7 13.5h26M7 20h26M7 26.5h26M13.5 7v26M20 7v26M26.5 7v26" stroke-width="0.9"/></svg>
-          <h3>Mosquiteros</h3>
-          <p>A medida de cada abertura.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="6" width="5" height="28"/><rect x="24" y="6" width="5" height="28"/><path d="M16 9h8M16 31h8"/></svg>
-          <h3>DVH</h3>
-          <p>Doble vidrio hermético: aísla del frío, del calor y del ruido.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="8"/><path d="M9 14v20M31 14v20M9 18.5h22M9 23h22M9 27.5h22M9 32h22"/></svg>
-          <h3>Insonorización de tapa rollos</h3>
-          <p>Para que no pasen ruido, frío ni aire.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 11 35 6M6 17h28M8 17v17M32 17v17M4 34h32"/><rect x="11" y="20" width="18" height="11"/></svg>
-          <h3>Techos vidriados y barandas</h3>
-          <p>A medida de cada obra.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" stroke-dasharray="3 2.2"/><rect x="11" y="11" width="18" height="18"/></svg>
-          <h3>Premarcos y tapajuntas</h3>
-          <p>Para obra nueva.</p>
-        </li>
-        <li>
-          <svg class="icono" viewBox="0 0 40 40" aria-hidden="true"><path d="M27 5.5a7 7 0 0 0-8.7 9L6 26.8 10.2 31l12.3-12.3a7 7 0 0 0 9-8.7l-4.2 4.2-4.4-1.1-1.1-4.4z"/></svg>
-          <h3>Service y reparación</h3>
-          <p>Ruedas, cierres, burletes y felpas.</p>
-        </li>
-      </ul>
-      <a class="more" href="#nosotros">Conocé cómo trabajamos</a>
     </section>
 
-    <section class="works" id="obras">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">PORTFOLIO</p>
-          <h2>Nuestras obras.</h2>
+    <section class="seccion" id="nosotros">
+      <div class="wrap nosotros">
+        <div class="nosotros-foto">
+          <img src="fotos/la-alicia/05.webp" alt="Interior de La Alicia con aberturas corredizas de piso a techo" width="1000" height="750" loading="lazy">
         </div>
-        <p>Aberturas de aluminio.<br>Proyectos que hablan por sí mismos.</p>
-      </div>
-      <div id="grid" class="grid"></div>
-    </section>
-
-    <!-- Sobre nosotros, con todo el detalle -->
-    <section class="about" id="nosotros">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">NOSOTROS</p>
-          <h2>Más de 20 años haciendo aberturas a medida.</h2>
-        </div>
-        <p>Fabricamos y colocamos aberturas de aluminio a medida para casas, departamentos, locales y edificios, en CABA y GBA. Nos encargamos de todo el proceso, de la primera visita a la colocación.</p>
-      </div>
-
-      <h3 class="about-title">Cómo trabajamos</h3>
-      <ol class="steps">
-        <li><span>01</span><h4>Visita y medición</h4><p>Vamos a la obra y tomamos las medidas.</p></li>
-        <li><span>02</span><h4>Presupuesto</h4><p>Te pasamos el presupuesto según la línea y la terminación que elijas.</p></li>
-        <li><span>03</span><h4>Fabricación</h4><p>Hacemos cada abertura en nuestro taller de Quilmes.</p></li>
-        <li><span>04</span><h4>Colocación</h4><p>Instalamos cada abertura y la dejamos lista para usar.</p></li>
-      </ol>
-
-      <div class="about-cols">
-        <div>
-          <h3 class="about-title">Líneas y terminaciones</h3>
+        <div class="nosotros-texto">
+          <h2 class="titulo">Más de 20 años haciendo aberturas a medida.</h2>
+          <p>Fabricamos y colocamos aberturas de aluminio a medida para casas, departamentos, locales y edificios, en CABA y GBA. Nos encargamos de todo el proceso, de la primera visita a la colocación.</p>
+          <h3>Cómo trabajamos</h3>
+          <ol class="pasos">
+            <li><span>01</span><div><h4>Visita y medición</h4><p>Vamos a la obra y tomamos las medidas.</p></div></li>
+            <li><span>02</span><div><h4>Presupuesto</h4><p>Te pasamos el presupuesto según la línea y la terminación que elijas.</p></div></li>
+            <li><span>03</span><div><h4>Fabricación</h4><p>Hacemos cada abertura en nuestro taller de Quilmes.</p></div></li>
+            <li><span>04</span><div><h4>Colocación</h4><p>Instalamos cada abertura y la dejamos lista para usar.</p></div></li>
+          </ol>
+          <h3>Líneas y terminaciones</h3>
           <p>Trabajamos con distintas líneas de aluminio según la necesidad y el presupuesto: desde la línea Herrero hasta Módena y A30 New para grandes dimensiones. Terminaciones en blanco, negro, anodizado natural y otras.</p>
         </div>
       </div>
     </section>
-
-    <section class="contact" id="contacto">
-      <div>
-        <p class="eyebrow">CONTACTO</p>
-        <h2>Escribinos y coordinamos una visita.</h2>
-        <p class="contact-place" id="contact-place"></p>
-      </div>
-      <div class="contact-links" id="contact-links"></div>
-    </section>
   </main>
 
   <footer class="end">
-    <img src="logo/logo.svg" alt="Orion Aluminio" width="423" height="104">
-    <span>Tecnología y diseño en aberturas</span>
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Orion Aluminio, ir al inicio">
+        <img class="marca" src="logo/oa.png" alt="" width="216" height="132">
+        <img class="nombre" src="logo/nombre-blanco.svg" alt="" width="259" height="83">
+      </a>
+      <nav aria-label="Pie de página">
+        <a href="#servicios">Qué hacemos</a>
+        <a href="#obras">Obras</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
+      <p>© <span id="anio">2026</span> Orion Aluminio. Aberturas de aluminio a medida.</p>
+    </div>
   </footer>
 
   <!-- Visor de fotos de cada obra -->
   <dialog id="gallery" aria-labelledby="gallery-title" tabindex="-1">
     <div class="dialog-top">
       <div>
-        <p class="eyebrow">NUESTRAS OBRAS</p>
+        <p class="etiqueta">Nuestras obras</p>
         <h2 id="gallery-title"></h2>
       </div>
       <div class="dialog-actions">
-        <button id="share" type="button">Compartir</button>
-        <button id="close" type="button">Cerrar ✕</button>
+        <button id="share" class="btn-visor" type="button">Compartir</button>
+        <button id="close" class="btn-visor cerrar" type="button">Cerrar</button>
       </div>
     </div>
     <div class="viewer">
-      <button id="prev" type="button" aria-label="Foto anterior">‹</button>
+      <button id="prev" class="flecha" type="button" aria-label="Foto anterior">‹</button>
       <img id="photo" alt="">
-      <button id="next" type="button" aria-label="Foto siguiente">›</button>
+      <iframe id="video" hidden allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <button id="next" class="flecha" type="button" aria-label="Foto siguiente">›</button>
     </div>
     <div class="gallery-bottom">
       <p id="photo-count" aria-live="polite"></p>
